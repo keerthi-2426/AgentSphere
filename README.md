@@ -22,6 +22,7 @@ The system supports verification, feedback-based revisions, and human-in-the-loo
 - **Feedback-Based Revision:** Supports sending feedback for further improvements.
 - **Workflow Orchestration:** Uses LangGraph to coordinate agent execution.
 - **Checkpointing:** Uses SQLite-based checkpoint persistence.
+-   Tavily Search API – Web search and information retrieval
 
 ## 🏗️ System Architecture
 
@@ -129,6 +130,7 @@ Create a `.env` file inside the backend directory and configure the required API
 
 ```env
 GOOGLE_API_KEY=your_gemini_api_key
+TAVILY_API_KEY=your_tavily_api_key
 ```
 
 Never upload your actual API keys to GitHub.
